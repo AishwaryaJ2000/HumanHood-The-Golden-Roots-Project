@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+   <title>About Us</title>
+  <link rel="icon" href="logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+
+<style>
+/* styles.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+ background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(255, 244, 212, 0.9));
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #2cb768, #ffcc00);
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 25px;
+  font-weight: 300;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.mission, .values {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  margin-bottom: 40px;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.member {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  flex: 1 1 calc(33% - 20px);
+}
+
+.member img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.values ul {
+  list-style: none;
+  padding: 0;
+}
+
+.values li {
+  font-size: 16px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.values li::before {
+  content: '✔️';
+  position: absolute;
+  left: 0;
+}
+
+footer {
+  background-color: #2e8b57;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+  </style>
+
+</head>
+<body>
+
+<!-- navigation bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="brand">🌿HumanHood </div>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="app copy.html">Home</a></li>
+        <li><a href="homies.html">Golden Community</a></li>
+        <li><a href="Reference.html">References</a></li>
+        <li><a href="donation.html">Donation</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="Feedback.html">Feedback</a></li>
+        <li><a href="#" class="btn yellow" onclick="openLogin()">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+<pre>
+  <header>
+    <h1>About Us</h1>
+    <h2>
+      <p>Empowering communities through compassion and action.</p>
+    </h2>
+  </header>
+  </pre>
+<pre>
+<!-- about section -->
+  <section class="about"   style="border: 2px solid #047882; padding: 10px;">
+    <h2>About HumanHood <small>Golden Roots</small></h2>
+    <p>
+  HumanHood is a web application that connects senior citizens with compassionate volunteers.
+      Our mission is to fight loneliness, build friendships, and create a caring community.
+      Volunteers register and after confirmation, they can meet seniors for companionship,
+      activities, and meaningful conversations.
+    </p><p>
+
+    </p>
+  </section>
+</pre>
+  <section class="mission"  style="border: 2px solid #047882; padding: 10px;">
+    <centre><h2>Our Mission</h2></centre>
+    <p>
+  We strive to uplift lives by connecting volunteers with meaningful causes. Our goal is to create a world where kindness drives change.</p>
+  </section>
+
+  <section class="team">
+      <centre><h2>Meet the Team</h2></centre>
+    <div class="team-grid">
+      <div class="member"  style="border: 2px solid #047882; padding: 10px;">
+        <img src="member1.jpg" alt="Team Member 1">
+        <h3>Aishwarya Jadkar</h3>
+        <p>Founder & Visionary</p>
+      </div>
+      <div class="member"  style="border: 2px solid #047882; padding: 10px;">
+        <img src="member2.jpg" alt="Team Member 2">
+        <h3>Sakshi Kanase</h3>
+        <p>Operations Lead</p>
+      </div>
+      <div class="member"  style="border: 2px solid #047882; padding: 10px;">
+        <img src="member3.jpg" alt="Team">
+        <h3>Incredible Nerds</h3>
+        <p>Community Manager</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="values"  style="border: 2px solid #047882; padding: 10px;">
+   <centre><h2>Our Values</h2></centre> 
+    <ul>
+      <li>🌱 Integrity in every action</li>
+      <li>🤝 Collaboration over competition</li>
+      <li>💡 Innovation with empathy</li>
+      <li>🌍 Inclusivity and diversity</li>
+    </ul>
+  </section>
+
+  <!--Login Form For Volunteers-->
+
+  <div class="popup-overlay"  id="popupLogin">
+    <div class="popup-box1" class="form-container" >
+    <form class="login-form" action="/login" method="POST">
+      <h2>Volunteer Login</h2>
+
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="OTP">OTP</label>
+      <input type="OTP" id="OTP" name="OTP" required>
+
+       <centre><button type="submit" class="close-btn">Login</button>
+      <button type="button" class="close-btn" onclick="closeLogin()">Cancel</button></centre>
+    </form>
+    </div>
+  </div>
+
+
+<script>
+    function openLogin() {
+      document.getElementById("popupLogin").style.display = "flex";
+    }
+
+    function closeLogin() {
+      document.getElementById("popupLogin").style.display = "none";
+    }
+
+  </script>
+
+
+  <footer>
+    <p>&copy; 2025 Your Organization. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <title>About Us</title>
+  <link rel="icon" href="logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+
+<style>
+/* styles.css */
+body {
+  margin: 0;
+  padding: 0;
+ background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(255, 244, 212, 0.9));
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.feedback-container {
+  background-color: #ffffff;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  width: 500px;
+  max-width: 95%;
+  align-items: center;
+}
+
+.feedback-container h1 {
+  text-align: center;
+  color: #00796b;
+  margin-bottom: 10px;
+}
+
+.feedback-container .intro {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.feedback-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+.feedback-form input,
+.feedback-form select,
+.feedback-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.feedback-form button {
+  width: 100%;
+  padding: 12px;
+  background-color:  #2e8b57;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.feedback-form button:hover {
+  background-color: #004d40;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #2e8b57;
+  padding: 15px 20px;
+  position: fixed;       /* Keeps it at the top */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  color: white;
+}
+
+ /* footer {
+  background-color: #2e8b57;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  bottom: auto;
+} */
+
+
+
+</style>
+<body>
+
+<!-- navigation bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="brand">🌿HumanHood</div>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="app copy.html">Home</a></li>
+        <li><a href="homies.html">Golden Community</a></li>
+        <li><a href="Reference.html">References</a></li>
+        <li><a href="donation.html">Donation</a></li>
+        <li><a href="AboutUs.html">About Us</a></li>
+        <li><a href="#">Feedback</a></li>
+        <li><a href="#" class="btn yellow" onclick="openLogin()">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="feedback-container">
+    <h1>We Value Your Feedback</h1>
+    <p class="intro">Your thoughts help us grow and serve better. Please share your experience or suggestions below.</p>
+
+    <form class="feedback-form" action="/submit-feedback" method="POST">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="rating">Rate Your Experience</label>
+      <select id="rating" name="rating" required>
+        <option value="">-- Select --</option>
+        <option value="excellent">Excellent</option>
+        <option value="good">Good</option>
+        <option value="average">Average</option>
+        <option value="poor">Poor</option>
+      </select>
+
+      <label for="comments">Your Feedback</label>
+      <textarea id="comments" name="comments" rows="5" required></textarea>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </div>
+
+ <!--Login Form For Volunteers-->
+
+  <div class="popup-overlay"  id="popupLogin">
+    <div class="popup-box1" class="form-container" >
+    <form class="login-form" action="/login" method="POST">
+      <h2>Volunteer Login</h2>
+
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="OTP">OTP</label>
+      <input type="OTP" id="OTP" name="OTP" required>
+
+       <center><button type="submit" class="close-btn">Login</button>
+      <button type="button" class="close-btn" onclick="closeLogin()">Cancel</button></center>
+    </form>
+    </div>
+  </div>
+
+
+<script>
+    function openLogin() {
+      document.getElementById("popupLogin").style.display = "flex";
+    }
+
+    function closeLogin() {
+      document.getElementById("popupLogin").style.display = "none";
+    }
+
+  </script>
+
+  <!-- footer -->
+  <!-- <footer>
+    <p> &copy; 2025 HumanHood-Golden Roots. All Rights Reserved.</p>
+    <small>"Hands to Heal,Hearts to Care"</small>
+  </footer> -->
+
+</body>
+</html>

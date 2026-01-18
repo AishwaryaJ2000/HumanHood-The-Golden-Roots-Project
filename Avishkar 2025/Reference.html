@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>References</title>
+  <link rel="icon" href="logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    form-container {
+      max-width: 100%;
+      max-height: 100%;
+      margin: 30px auto;
+      background-color: white;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      display: none;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+
+    .navbar {
+  width: 100%;
+  background-color:#2e8b57;
+  padding: 15px 20px;
+  position: fixed;       /* Keeps it at the top */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  color: white;
+}
+
+.form-container {
+  margin-top: 80px;      /* Pushes form below navbar */
+}
+
+.box {
+            width: 200px;
+            height: 300px;
+            background-color: rgb(188, 199, 129);
+            box-shadow: 0 8px 6px -6px gray; /* Horizontal offset, Vertical offset, Blur radius, Spread radius, Color */
+        }
+
+  </style>
+
+</head>
+
+<body>
+    <header>
+        <center><font color="brown"><h1>Welcome to HumanHood </h1></font></center>
+        <HR>
+            <!-- navigation bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="brand">🌿HumanHood</div>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="app copy.html">Home</a></li>
+        <li><a href="homies.html">Golden Community</a></li>
+        <li><a href="#">References</a></li>
+        <li><a href="donation.html">Donation</a></li>
+        <li><a href="AboutUs.html">About Us</a></li>
+        <li><a href="Feedback.html">Feedback</a></li>
+        <li><a href="#" class="btn yellow" onclick="openLogin()">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+        
+    </header>
+        
+        <div class="Oldage Homes-info">
+            <center><h1><bold>Oldage Homes</bold></h1></center>
+            <table border="2" width="100%">
+                <tr>
+                    <td width="50%" align="center"  class="box">
+                        <div>
+                            <h4>Manuski OldAge Home</h4>
+            
+                            <p><strong>Address: </strong><a href="https://maps.app.goo.gl/famwKcAt17fWY7vu6?g_st=aw">Khese Park, Lohgaon, Pune Maharashtra</a></p>
+                            <p><strong>Phone:</strong>  0165456</p>
+                        </div>
+                    </td> 
+                    <td width="50%" align="center"  class="box">
+                        <div>
+                            <h4>Samarpan Old Age Home</h4>
+                             <p><strong>Address:</strong><a href="https://maps.app.goo.gl/z3SceEjpiy2R8vTb6?g_st=aw">Hadapasar, Loni Kalbhor, Pune Maharashtra</a></p>
+                             
+                             <p><strong>Phone:</strong>0123456</p>
+                        </div>  
+                    </td>   </tr>
+                
+                <tr>
+                    <td width="50%" align="center"  class="box">
+                        <div>
+                            <h4>Happinest Trust Old Age Home</h4>
+                             <p><strong>Address:</strong><a href="https://maps.app.goo.gl/C5iPCWaMTUMMTabp8?g_st=aw">Ashtapur,Pune Maharashtra</a></p>
+                             
+                             <p><strong>Phone:</strong>  02235565</p>
+                        </div>
+                    </td>
+                    <td width="50%" align="center"  class="box">
+                        <div>
+                            <h4>Epoch Elder Care- Picassso</h4>
+                             <p><strong>Address:</strong><a href="https://maps.app.goo.gl/okS8dQSGS6orNgw58?g_st=aw">Nyati County, Mohammed Wadi,Pune Maharashtra</a></p>
+                             <p><strong>Phone:</strong>  0546768</p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+                
+     
+        
+
+      <!--Login Form For Volunteers-->
+
+
+  <div class="popup-overlay"  id="popupLogin">
+    <div class="popup-box1" class="form-container" >
+    <form class="login-form" action="/login" method="POST">
+      <h2>Volunteer Login</h2>
+
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="OTP">OTP</label>
+      <input type="OTP" id="OTP" name="OTP" required>
+
+       <center><button type="submit" class="close-btn">Login</button>
+      <button type="button" class="close-btn" onclick="closeLogin()">Cancel</button></center>
+    </form>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+    
+   <script>
+    function openPopup1() {
+      document.getElementById("popup1").style.display = "flex";
+    }
+
+    function closePopup1() {
+      document.getElementById("popup1").style.display = "none";
+    }
+
+     function openPopup2() {
+      document.getElementById("popup2").style.display = "flex";
+    }
+
+    function closePopup2() {
+      document.getElementById("popup2").style.display = "none";
+    }
+
+    function openLogin() {
+      document.getElementById("popupLogin").style.display = "flex";
+    }
+
+    function closeLogin() {
+      document.getElementById("popupLogin").style.display = "none";
+    }
+
+  </script>
+
+
+
+
+
+<!-- footer -->
+  <footer>
+    <p> &copy; 2025 HumanHood-Golden Roots. All Rights Reserved.</p>
+    <small>"Hands to Heal,Hearts to Care"</small>
+  </footer>
+
+</body>
+</html>

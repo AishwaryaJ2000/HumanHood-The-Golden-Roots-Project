@@ -1,0 +1,305 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(255, 244, 212, 0.9));
+    color: #333;
+}
+
+.navbar {
+    background-color: #2e8b57;
+    padding: 15px 30px;
+    position: relative;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: rgb(219, 157, 187);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    transition: all 0.3s ease;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-links .btn {
+    background-color: #ffcc00;
+    color: #333;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.nav-links li a:hover {
+    color: #ffd700;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.hero {
+    height: 90vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+    background: url("image.jpeg") center center/cover no-repeat;
+}
+
+.content {
+    max-width: 700px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.hero-buttons .btn {
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn.green {
+    background-color: #2e8b57;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn.yellow {
+    background-color: #ffcc00;
+    color: #333;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn.green:hover {
+    background-color: #256d47;
+}
+
+.btn.yellow:hover {
+    background-color: #e6b800;
+}
+
+.about {
+    padding: 60px 30px;
+    text-align: center;
+    background-color: #fefefe;
+}
+
+.about h2 {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1rem;
+    color: #555;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1rem;
+    color: #555;
+}
+
+footer {
+    background-color: #2e8b57;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: auto;
+    font-size: 0.9rem;
+    bottom: 0;
+}
+
+@media (max-width:760px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 14px;
+        background: #2e8b57;
+        position: absolute;
+        top: 60px;
+        right: 30px;
+        padding: 20px;
+        border-radius: 8px;
+        display: none;
+    }
+
+    .hero {
+        background-position: center top;
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero-buttons.btn {
+        display: flex;
+        margin: 10px auto;
+    }
+}
+
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.popup-box,
+.popup-box input,
+.popup-box textarea {
+    background: rgb(251, 253, 254);
+    padding: 10px 10px 10px 10px;
+    border-radius: 8px;
+    width: 80%;
+    height: auto;
+    max-width: 500px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    text-align: left;
+}
+
+.close-btn {
+    margin-top: 20px;
+    background-color: #6a9c89;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    background-color: #588c7e;
+}
+
+
+
+.login-container,
+.login-form input,
+.login-form textarea {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    max-width: 90%;
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.login-form input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-form button {
+    width: 40%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background-color: #218838;
+}
+
+.popup-box1 {
+    background: rgb(251, 253, 254);
+    padding: 10px;
+    border-radius: 8px;
+    width: 50%;
+    height: 40%;
+    max-width: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    text-align: left;
+}
+
+
+.button-group button {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+#donation-type {
+    width: 100%;
+    height: 140px;
+    /* Shows multiple options clearly */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+    box-sizing: border-box;
+}

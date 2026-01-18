@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Homies</title>
+  <link rel="icon" href="logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+
+<style>
+    /* styles.css */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+ background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(255, 244, 212, 0.9));
+}
+
+.gallery-container {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.gallery-container h2 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.gallery-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.gallery-item {
+  width: 32%;
+  margin-bottom: 30px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: flex;
+}
+
+.gallery-item img {
+  width: 100px;
+  height: 100px;
+  display: block;
+  align-content: block;
+}
+
+.gallery-item p {
+  padding: 10px;
+  font-size: 14px;
+  color: #555;
+}
+</style>
+
+</head>
+<body>
+
+<!-- navigation bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="brand">🌿HumanHood</div>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="app copy.html">Home</a></li>
+        <li><a href="#"></a>Golden Community</li>
+        <li><a href="Reference.html">References</a></li>
+        <li><a href="donation.html">Donation</a></li>
+         <li><a href="AboutUs.html">About Us</a></li>
+        <li><a href="Feedback.html">Feedback</a></li>
+        <li><a href="#" class="btn yellow" onclick="openLogin()">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="gallery-container">
+    <h2>Homies Details</h2>
+    <div class="gallery-row">
+      <div class="gallery-item">
+        <center><img src="img/img (1).png" alt="Volunteering at park"></center>
+        <p>ABC</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (2).png" alt="Food distribution"></center>
+        <p>CDE</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (3).png" alt="Teaching kids" ></center>
+        <p>EFG</p>
+      </div>
+      <br>
+      <div class="gallery-item">
+        <center><img src="img/img (4).png" alt="Volunteering at park"></center>
+        <p>GHI</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (5).png" alt="Food distribution"></center>
+        <p>IJK</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (6).png" alt="Teaching kids"></center>
+        <p>KLM</p>
+      </div>
+      <br>
+      <div class="gallery-item">
+        <center><img src="img/img (7).png" alt="Volunteering at park"></center>
+        <p>MNO</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (8).png" alt="Food distribution"></center>
+        <p>OPQ</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (9).png" alt="Teaching kids"></center>
+        <p>QRS</p>
+      </div>
+      <br>
+      <div class="gallery-item">
+        <center><img src="img/img (10).png" alt="Volunteering at park"></center>
+        <p>STU</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (11).png" alt="Food distribution"></center>
+        <p>UVW</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (12).png" alt="Teaching kids"></center>
+        <p>WXY</p>
+      </div>
+      <br>
+      <div class="gallery-item">
+        <center><img src="img/img (13).png" alt="Volunteering at park"></center>
+        <p>XYZ</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (14).png" alt="Food distribution"></center>
+        <p>YZA</p>
+      </div>
+      <div class="gallery-item">
+        <center><img src="img/img (15).png" alt="Teaching kids"></center>
+        <p>ZAB</p>
+      </div>
+      <br>
+    </div>
+  </div>
+
+   
+<!--Login Form For Volunteers-->
+
+  <div class="popup-overlay"  id="popupLogin">
+    <div class="popup-box1" class="form-container" >
+    <form class="login-form" action="/login" method="POST">
+      <h2>Volunteer Login</h2>
+
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="OTP">OTP</label>
+      <input type="OTP" id="OTP" name="OTP" required>
+
+       <center><button type="submit" class="close-btn">Login</button>
+      <button type="button" class="close-btn" onclick="closeLogin()">Cancel</button></center>
+    </form>
+    </div>
+  </div>
+
+
+<script>
+    function openLogin() {
+      document.getElementById("popupLogin").style.display = "flex";
+    }
+
+    function closeLogin() {
+      document.getElementById("popupLogin").style.display = "none";
+    }
+
+  </script>
+
+  <!-- footer -->
+  <footer>
+    <p> &copy; 2025 HumanHood-Golden Roots. All Rights Reserved.</p>
+    <small>"Hands to Heal,Hearts to Care"</small>
+  </footer>
+
+</body>
+</html>

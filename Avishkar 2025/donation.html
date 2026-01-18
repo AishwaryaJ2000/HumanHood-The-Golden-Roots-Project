@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Donate to Our Cause</title>
+  <link rel="icon" href="logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+
+<style>
+  /* styles.css */
+body {
+  margin: 0;
+  padding: 0;
+ background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(255, 244, 212, 0.9));
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.donation-container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  width: 500px;
+  max-width: 95%;
+}
+
+.donation-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.donation-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+}
+
+.donation-form input,
+.donation-form select,
+.donation-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.donation-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #00796b;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.donation-form button:hover {
+  background-color: #0056b3;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #2e8b57;
+  padding: 15px 20px;
+  position: fixed;       /* Keeps it at the top */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  color: white;
+}
+
+.form-container {
+  margin-top: 80px;      /* Pushes form below navbar */
+}
+
+</style>
+</head>
+<body>
+
+<!-- navigation bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="brand">🌿HumanHood</div>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="app copy.html">Home</a></li>
+        <li><a href="homies.html">Golden Community</a></li>
+        <li><a href="Reference.html">References</a></li>
+        <li><a href="#">Donation</a></li>
+        <li><a href="AboutUs.html">About Us</a></li>
+        <li><a href="Feedback.html">Feedback</a></li>
+        <li><a href="#" class="btn yellow" onclick="openLogin()">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="donation-container">
+    <form class="donation-form">
+      <h2>Make a Donation</h2>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="donation-type">Type of Donation</label>
+      <select id="donation-type" name="donation_type[]" onchange="toggleDonationFields()" multiple required>
+        <option value="">-- Select --</option>
+        <option value="financial">Financial</option>
+        <option value="clothes">Clothes</option>
+        <option value="food">Food</option>
+        <option value="other">Other Items</option>
+      </select>
+
+      <div id="financial-fields" style="display: none;">
+        <label for="amount">Donation Amount (INR)</label>
+        <input type="number" id="amount" name="amount" min="1">
+
+        <label for="method">Payment Method</label>
+        <select id="method" name="payment_method">
+          <option value="">-- Select --</option>
+          <option value="upi">UPI</option>
+          <option value="card">Credit/Debit Card</option>
+          <option value="netbanking">Net Banking</option>
+        </select>
+      </div>
+
+      <div id="inkind-fields" style="display: none;">
+        <label for="donation-mode">Donation Mode</label>
+        <select id="donation-mode" name="donation_mode">
+          <option value="">-- Select --</option>
+          <option value="visit">Visit to Donate</option>
+          <option value="online">Online Pickup Request</option>
+        </select>
+      </div>
+
+      <label for="message">Message (Optional)</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button type="submit">Submit Donation</button>
+     
+    </form>
+  </div>
+
+<!--Login Form For Volunteers-->
+  <div class="popup-overlay"  id="popupLogin">
+    <div class="popup-box1" class="form-container" >
+    <form class="login-form" action="/login" method="POST">
+      <h2>Volunteer Login</h2>
+
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="OTP">OTP</label>
+      <input type="OTP" id="OTP" name="OTP" required>
+
+       <center><button type="submit" class="close-btn">Login</button>
+      <button type="button" class="close-btn" onclick="closeLogin()">Cancel</button></center>
+    </form>
+    </div>
+  </div>
+
+
+
+  <!-- footer -->
+  <!-- <footer>
+    <p> &copy; 2025 HumanHood-Golden Roots. All Rights Reserved.</p>
+    <small>"Hands to Heal,Hearts to Care"</small>
+  </footer> -->
+
+  <script>
+    function toggleDonationFields() {
+      const type = document.getElementById("donation-type").value;
+      document.getElementById("financial-fields").style.display = (type === "financial") ? "block" : "none";
+      document.getElementById("inkind-fields").style.display = (type !== "financial" && type !== "") ? "block" : "none";
+    }
+
+     function openLogin() {
+      document.getElementById("popupLogin").style.display = "flex";
+    }
+
+    function closeLogin() {
+      document.getElementById("popupLogin").style.display = "none";
+    }
+
+  </script>
+
+
+
+</body>
+</html>
